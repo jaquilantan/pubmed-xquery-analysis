@@ -1,0 +1,15 @@
+<reviewSpeed category="Fast (90 days or less)"
+             articles="14"
+             averageDays="70"
+             shortest="22"
+             longest="90"/>
+<reviewSpeed category="Typical (91 to 180 days)"
+             articles="30"
+             averageDays="122"
+             shortest="92"
+             longest="178"/>
+<reviewSpeed category="Slow (more than 180 days)"
+             articles="6"
+             averageDays="270"
+             shortest="182"
+             longest="413"/>

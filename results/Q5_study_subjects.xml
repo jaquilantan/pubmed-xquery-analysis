@@ -1,0 +1,12 @@
+<studies subjects="Humans only"
+         articles="18"
+         examplePMIDs="23593281, 23593285, 23593288"/>
+<studies subjects="Animals only"
+         articles="15"
+         examplePMIDs="23593283, 23593284, 23593289"/>
+<studies subjects="Humans and animals"
+         articles="10"
+         examplePMIDs="23593282, 23593287, 23593290"/>
+<studies subjects="Neither (no Humans/Animals tag)"
+         articles="7"
+         examplePMIDs="23593286, 23593293, 23593304"/>

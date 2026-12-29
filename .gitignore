@@ -1,0 +1,4 @@
+queries/pubmed50.xml
+output/
+__pycache__/
+.DS_Store
